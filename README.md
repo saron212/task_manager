@@ -7,12 +7,15 @@ Task Manager App
 Task Manager App is a simple Flutter application that helps users keep track of their daily tasks. Users can add, edit, complete, view, and delete tasks in a clean and easy-to-use interface. The app uses local in-memory state, so tasks are available while the app is running.
 
 ## Screenshots
-Screenshots are not included in this repository yet. Please capture and add them manually before submission:
 
-1. `screenshots/task_list.png` — Task List screen (home dashboard showing pending tasks / empty state).
-2. `screenshots/add_task.png` or `screenshots/edit_task.png` — Add Task screen or Edit Task screen (showing the task form).
+### Task List Screen
+![Task List Screen](screenshots/task_list.jpg)
 
-Suggested capture steps (manual): run `flutter run -d chrome` (or an emulator/device), open the required screen, take a screenshot, then save it with the exact filename above in a `screenshots/` folder.
+### Add Task Screen
+![Add Task Screen](screenshots/add_task.jpg)
+
+### Completed Tasks Screen
+![Completed Tasks Screen](screenshots/completed_tasks.jpg)
 
 ## Widgets and Concepts Used
 - GoRouter
